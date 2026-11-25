@@ -72,29 +72,41 @@
 
 Everything profiled for 1Balance is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/1balance/](https://apis.io/providers/1balance/)** — or go straight to one of the APIs or properties below.
 
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [1Balance Domain Security](https://apis.io/security/1balance/1balance-domain-security/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://1balance.com)
+- [Documentation](https://1balance.com/pages/about-us)
+- [Support](https://1balance.com/pages/contact-us)
 - [Blog](https://1balance.com/blogs/well-true)
 - [Terms of service](https://1balance.com/policies/terms-of-service)
 - [Privacy policy](https://1balance.com/policies/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 8.4** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 14.2** — emerging · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
-| Discoverability | 48.2 |
+| Discoverability | 55.4 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 2.4 |
-| Access clarity | 21.1 |
+| Developer ergonomics | 16.7 |
+| Access clarity | 31.9 |
 
-**Agent readiness 0.0** — human-only
+**Agent readiness 4.4** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -114,9 +126,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
-| Protected Resource Metadata | — |
+| Protected Resource Metadata | verified |
 | Dynamic Client Registration | — |
-| Agentic Commerce | — |
+| Agentic Commerce | platform (partial credit) |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
 **Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
 
